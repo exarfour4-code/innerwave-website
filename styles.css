@@ -67,32 +67,27 @@ img,svg{max-width:100%}
 .hero-link{font-size:11px;color:var(--text);display:inline-flex;align-items:center;gap:17px;border-bottom:1px solid var(--purple);padding:0 0 7px}
 .hero-link span{color:var(--purple);font-size:17px}
 .hero-side-note{position:absolute;right:5vw;bottom:37px;color:#77727E;font-size:10px;writing-mode:vertical-rl}
-.marquee{background:var(--yellow);color:#080808;padding:13px 0;overflow:hidden;font-size:14px;font-weight:700;line-height:1.2;margin:0 -5px;width:calc(100% + 10px);transform:rotate(-.35deg) scale(1.006);}
-.marquee-track{display:flex;align-items:center;gap:25px;width:max-content;white-space:nowrap;animation:marquee 30s linear infinite}
-.marquee-track b{font-weight:500}
-@keyframes marquee{to{transform:translateX(-33.333%)}}
+.marquee{height:48px;background:#FFD60A;color:#050505;overflow:hidden;border-top:2px solid #050505;border-bottom:2px solid #050505;display:flex;align-items:center;width:100%;margin:0;padding:0;transform:none;rotate:0deg;font:700 15px/1 var(--font);letter-spacing:.06em}
+.marquee-track{display:flex;align-items:center;flex:0 0 auto;width:max-content;white-space:nowrap;animation:marquee 20s linear infinite;will-change:transform}
+.marquee-group{display:flex;align-items:center;gap:18px;flex:0 0 auto;padding-right:18px}
+.marquee-track b{font-weight:700}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .process-section{background:var(--paper);color:var(--ink);padding:88px 5vw 92px;position:relative}
-.process-header{display:grid;grid-template-columns:1fr auto;align-items:end;gap:16px;margin:0 0 28px}
-.process-index{grid-column:1/-1;font-size:11px;color:#55515A;margin:0}
+.process-header{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 28px}
+.process-index{font-size:11px;color:#8C8993;margin:0}
 .process-header h2{font:700 clamp(54px,7.5vw,105px)/.82 var(--font);letter-spacing:-.09em;text-transform:uppercase;margin:0}
-.process-header h2 span{color:var(--red);font-size:.6em;margin-left:8px}
-.hand-note{font:500 26px/1.05 var(--hand);color:#2B292D;letter-spacing:0}
-.note-top{margin:0 3vw 8px 0;transform:rotate(-4deg);color:var(--red);white-space:nowrap}
-.sketch-board{
-  position:relative;min-height:440px;padding:34px 22px 44px;background:#F2F0EA;
-  border:1px solid #B9B5AE;transform:rotate(-.35deg);
-  box-shadow:7px 8px 0 rgba(0,0,0,.08);overflow:hidden
-}
-.sketch-margin{font-size:10px;color:#77716F;border-bottom:1px solid #CFCBC4;padding-bottom:12px}
-.process-drawing{display:block;width:100%;height:auto;min-height:300px;overflow:visible;margin:10px auto 0}
-.drawing-label{font-size:12px;letter-spacing:1.4px;fill:#222}
-.note-star{position:absolute;left:10%;top:20%;transform:rotate(-7deg)}
-.note-orbit{position:absolute;left:42%;top:18%;transform:rotate(3deg);color:#D52D27}
-.note-thorn{position:absolute;right:6%;top:21%;transform:rotate(4deg)}
-.red-mark{position:absolute;color:var(--red);font:600 31px var(--hand)}
-.red-mark-one{left:27%;top:11%;transform:rotate(-12deg)}
-.red-mark-two{right:26%;bottom:19%;transform:rotate(8deg)}
-.sketch-footer{display:flex;justify-content:space-between;gap:18px;border-top:1px solid #CFCBC4;padding-top:12px;font-size:10px;color:#77716F}
+.process-header h2 span{color:var(--purple);font-size:.6em;margin-left:8px}
+.sketch-board.blueprint-board{position:relative;min-height:660px;padding:0;overflow:hidden;transform:none;box-shadow:none;border:1px solid #34313C;background-color:#0D0D12;background-image:linear-gradient(rgba(180,180,195,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(180,180,195,.075) 1px,transparent 1px);background-size:32px 32px}
+.blueprint-art{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.blueprint-grid{fill:none;stroke:#888594;stroke-width:.65;opacity:.17}
+.blueprint-label{position:absolute;z-index:2;color:#F2F0EA;font:500 11px/1.4 var(--mono);letter-spacing:.12em;white-space:nowrap}
+.blueprint-label span{display:inline-block;background:#0D0D12;padding:7px 9px;border:1px solid #494551}
+.label-star{left:4%;top:7%}
+.label-orbit{right:4%;top:9%}
+.label-thorn{right:4%;top:68%}
+.blueprint-hand-note{position:absolute;right:4%;bottom:5%;z-index:3;margin:0;color:#F2F0EA;font:500 20px/1 var(--hand);transform:rotate(-3deg)}
+.blueprint-footline{position:absolute;left:3%;right:3%;bottom:3%;display:flex;justify-content:space-between;color:#AAA6AF;font:400 10px var(--mono);letter-spacing:.1em}
+footer{display:flex;justify-content:space-between;gap:18px;border-top:1px solid #CFCBC4;padding-top:12px;font-size:10px;color:#77716F}
 footer{
   min-height:82px;padding:18px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;
   border-top:1px solid var(--line);font-size:10px;letter-spacing:.06em
@@ -136,24 +131,20 @@ footer{
   .hero-description{font-size:15px;line-height:1.5;margin-bottom:13px;max-width:36ch}
   .hero-link{font-size:11px}
   .hero-side-note{display:none}
-  .marquee{padding:14px 0;font-size:13px}
-  .marquee-track{gap:18px}
+  .marquee{height:48px;font-size:15px}
+  .marquee-group{gap:15px;padding-right:15px}
   .process-section{padding:57px 20px 62px}
-  .process-header{grid-template-columns:1fr;gap:14px;margin-bottom:21px}
+  .process-header{align-items:flex-start;flex-direction:column;gap:14px;margin-bottom:21px}
   .process-index{font-size:11px}
   .process-header h2{font-size:clamp(50px,14vw,64px)}
-  .note-top{margin:0 5px 0 0;justify-self:end;font-size:23px}
-  .sketch-board{padding:18px 12px 17px;min-height:0;transform:rotate(-.25deg)}
-  .sketch-margin{font-size:9px;padding-bottom:9px}
-  .process-drawing{min-height:0;height:auto;margin:12px auto}
-  .drawing-label{font-size:34px;letter-spacing:1px}
-  .hand-note{font-size:19px}
-  .note-star{left:4%;top:17%}
-  .note-orbit{left:34%;top:14%}
-  .note-thorn{right:2%;top:18%}
-  .red-mark-one{left:27%;top:9%;font-size:26px}
-  .red-mark-two{right:25%;bottom:17%;font-size:26px}
-  .sketch-footer{flex-direction:column;gap:5px;padding-top:9px;font-size:9px}
+  .sketch-board.blueprint-board{min-height:520px}
+  .blueprint-label{font-size:10px}
+  .label-star{left:3%;top:4%}
+  .label-orbit{right:3%;top:4%}
+  .label-thorn{right:3%;top:72%}
+  .blueprint-art{width:100%;height:100%;inset:0}
+  .blueprint-hand-note{right:4%;bottom:8%;font-size:18px}
+  .blueprint-footline{bottom:2%;font-size:9px}
   footer{padding:20px;display:grid;grid-template-columns:1fr auto;gap:13px}
   .footer-wordmark{font-size:20px}
   .footer-credits{align-items:flex-end;text-align:right}
