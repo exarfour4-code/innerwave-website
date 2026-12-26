@@ -1,9 +1,132 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07070a"><meta name="description" content="INNERWAVE® — Streetwear Division. Dream bigger. Move forward. Be different."><title>INNERWAVE® — Streetwear Division</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
-<body><header class="topbar"><a class="brand" href="#home"><span class="brand-star">✳</span><span class="brand-name">INNERWAVE<sup>®</sup><small>STREETWEAR DIVISION</small></span></a><nav><a class="active" href="#home">Beranda</a><a href="#collection">Koleksi</a><a href="#story">Tentang</a><a href="#lookbook">Lookbook</a><a href="#contact">Kontak</a></nav><a class="top-cta" href="#collection">EXPLORE COLLECTION <b>↗</b></a><button class="menu" aria-label="Menu">☰</button></header>
-<main id="home"><section class="hero"><div class="hero-copy"><p class="eyebrow">INNERWAVE®</p><h1>INNERWAVE</h1><p class="est">E S T . 2 0 2 6</p><p class="slogan">DREAM BIGGER. MOVE FORWARD. BE DIFFERENT.</p><p class="intro">INNERWAVE adalah lebih dari sekadar clothing brand.<br>Ini adalah simbol dari generasi yang terus melangkah,<br>berpikir lebih jauh, dan tampil beda di setiap langkah.</p><div class="hero-buttons"><a class="btn primary" href="#collection">Jelajahi Koleksi <span>→</span></a><a class="btn outline" href="#story">Tentang INNERWAVE</a></div><div class="hero-foot"><span>EST. 2026</span><i></i><span>STREETWEAR DIVISION</span></div></div><div class="hero-product"><img src="assets/hero-shirts.webp" alt="Mockup kaos INNERWAVE tampak depan dan belakang dari desain resmi pre-design"><div class="spec-card"><div><span>PREMIUM COTTON</span><b>✳</b></div><div><span>OVERSIZED FIT</span><b>▱</b></div><div><span>LIMITED DESIGN</span><b>◇</b></div></div><span class="vertical-note">INNERWAVE / FIRST COLLECTION / 2026</span></div><div class="scroll-note"><span>＋</span> SCROLL DOWN</div></section>
-<section class="collection" id="collection"><div class="collection-intro"><h2>OUR<br>COLLECTION</h2><p>10+ DESIGN EXCLUSIVE<br>HANYA DI INNERWAVE.</p><span class="slashes">▰▰▰</span></div><div class="collection-main"><div class="collection-top"><p class="eyebrow">FIRST CHAPTER / 2026</p><div class="gallery-controls"><button id="prev" aria-label="Geser ke kiri">‹</button><button id="next" aria-label="Geser ke kanan">›</button></div></div><div class="gallery" id="gallery"></div></div></section>
-<section class="lookbook" id="lookbook"><div class="lookbook-head"><p class="eyebrow">THE DESIGN LANGUAGE</p><h2>BUILT TO BE <em>DIFFERENT.</em></h2></div><img src="assets/lookbook-board.webp" alt="Papan lookbook resmi INNERWAVE berisi mockup kaos depan belakang, logo, detail sleeve dan label"><div class="lookbook-foot"><span>01 — GRAPHIC IDENTITY</span><span>02 — DETAILS MATTER</span><span>03 — OVERSIZED FIT</span></div></section>
-<section class="about-owner" id="story"><div class="about"><h2>TENTANG<br>INNERWAVE</h2><p>INNERWAVE berdiri pada tahun 2026 dengan tujuan menghadirkan produk streetwear berkualitas tinggi, desain futuristik, dan identitas yang kuat untuk generasi muda Indonesia.</p></div><div class="about-symbol">✳</div><div class="owner" id="owner"><p class="eyebrow">PEMILIK BRAND</p><h2>Farrel Leonardo Haris D' Apriliano</h2><span>Founder & Owner of INNERWAVE</span></div><blockquote>“MORE THAN JUST A BRAND.<br>IT'S A LIFESTYLE.”<b>▰▰▰▰</b></blockquote></section></main>
-<footer id="contact"><a class="brand" href="#home"><span class="brand-star">✳</span><span class="brand-name">INNERWAVE<sup>®</sup><small>STREETWEAR DIVISION</small></span></a><span>© 2026 INNERWAVE. All rights reserved.</span><div class="social"><a href="#contact">♪</a><a href="#contact">◎</a><a href="#contact">▶</a><a href="#contact">◈</a></div><span class="hash">#INNERWAVE</span></footer>
-<div class="modal" id="modal" aria-hidden="true"><button class="close" aria-label="Tutup">×</button><div class="modal-body"><div class="modal-photo" id="modal-photo"></div><div><p class="eyebrow" id="modal-no"></p><h3 id="modal-title"></h3><p id="modal-desc">Official INNERWAVE pre-design concept from the first collection.</p><span class="modal-est">INNERWAVE® / EST. 2026</span></div></div></div><script src="script.js"></script></body></html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="INNERWAVE — Drop 001. Ten pre-designs. Semarang, Indonesia.">
+  <title>INNERWAVE — Drop 001 / Streetwear Division</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="INNERWAVE beranda">INNERWAVE<span class="reg">®</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENU <span>＋</span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a><a href="#koleksi">Koleksi</a><a href="#tentang">Tentang</a><a href="#lookbook">Lookbook</a><a href="#kontak">Kontak</a>
+    </nav>
+    <a class="store-link" href="https://myrelstore.my.id/" target="_blank" rel="noopener">MYREL STORE <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-label="Slot foto kaos depan dan belakang">
+        <div class="asset-slot hero-slot" data-file="produk-01.jpg" data-alt="Foto kaos INNERWAVE depan"></div>
+        <div class="asset-slot hero-slot hero-slot-back" data-file="produk-02.jpg" data-alt="Foto kaos INNERWAVE belakang"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">INNERWAVE / EST. 2026</p>
+        <h1 id="hero-title">INNER<br class="hero-break">WAVE<span class="title-period">.</span></h1>
+        <p class="hero-meta">STREETWEAR DIVISION <span>—</span> SEMARANG</p>
+        <p class="hero-description">Drop 001 memuat 10 desain kaos hitam dengan potongan oversized. Dirancang oleh Farrel Leonardo.</p>
+        <a class="button button-primary" href="#koleksi">JELAJAHI KOLEKSI <span>↘</span></a>
+      </div>
+    </section>
+
+    <section class="spec-strip" aria-label="Spesifikasi koleksi">
+      <div><span>01 / MATERIAL</span><strong>PREMIUM COTTON</strong></div>
+      <div><span>02 / SILHOUETTE</span><strong>OVERSIZED FIT</strong></div>
+      <div><span>03 / SERIES</span><strong>LIMITED EDITION</strong></div>
+    </section>
+
+    <div class="marquee" aria-label="INNERWAVE Drop 001 Semarang"><div class="marquee-track"><span>INNERWAVE</span><b>—</b><span>DROP 001</span><b>—</b><span>SEMARANG</span><b>—</b><span>INNERWAVE</span><b>—</b><span>DROP 001</span><b>—</b><span>SEMARANG</span><b>—</b><span>INNERWAVE</span><b>—</b><span>DROP 001</span><b>—</b><span>SEMARANG</span><b>—</b></div></div>
+
+    <section class="collection section-wrap" id="koleksi">
+      <div class="section-heading">
+        <div><p class="eyebrow">DROP 001 / 2026</p><h2>KOLEKSI<span class="title-period">.</span></h2></div>
+        <p class="section-aside">10 DESAIN<br>KAOS HITAM / OVERSIZED</p>
+      </div>
+      <div class="bento-grid" id="product-grid">
+        <button class="product-card product-01" type="button" data-product="0">
+          <span class="product-index">01 / FEATURED</span><span class="asset-slot product-slot" data-file="produk-01.jpg" data-alt="SIGNAL WAVE"></span><span class="product-caption"><strong>01 SIGNAL WAVE</strong><span>↗</span></span>
+        </button>
+        <button class="product-card product-02" type="button" data-product="1">
+          <span class="product-index">02</span><span class="asset-slot product-slot" data-file="produk-02.jpg" data-alt="INNERWAVE VERTICAL"></span><span class="product-caption"><strong>02 INNERWAVE VERTICAL</strong><span>↗</span></span>
+        </button>
+        <button class="product-card product-03" type="button" data-product="2">
+          <span class="product-index">03</span><span class="asset-slot product-slot" data-file="produk-03.jpg" data-alt="STAR LOGO"></span><span class="product-caption"><strong>03 STAR LOGO</strong><span>↗</span></span>
+        </button>
+        <aside class="drop-card">
+          <p class="eyebrow">INNERWAVE / SEMARANG</p><strong>DROP<br>001<span>.</span></strong>
+          <p>10 desain. Kaos hitam. Oversized fit.</p>
+          <a href="#cara-order">CARA ORDER <span>↘</span></a>
+        </aside>
+        <button class="product-card" type="button" data-product="3"><span class="product-index">04</span><span class="asset-slot product-slot" data-file="produk-04.jpg" data-alt="PURPLE THORN"></span><span class="product-caption"><strong>04 PURPLE THORN</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="4"><span class="product-index">05</span><span class="asset-slot product-slot" data-file="produk-05.jpg" data-alt="MINIMAL STAR"></span><span class="product-caption"><strong>05 MINIMAL STAR</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="5"><span class="product-index">06</span><span class="asset-slot product-slot" data-file="produk-06.jpg" data-alt="CORE LOGO"></span><span class="product-caption"><strong>06 CORE LOGO</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="6"><span class="product-index">07</span><span class="asset-slot product-slot" data-file="produk-07.jpg" data-alt="CHROME WAVE"></span><span class="product-caption"><strong>07 CHROME WAVE</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="7"><span class="product-index">08</span><span class="asset-slot product-slot" data-file="produk-08.jpg" data-alt="ORBIT BACK"></span><span class="product-caption"><strong>08 ORBIT BACK</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="8"><span class="product-index">09</span><span class="asset-slot product-slot" data-file="produk-09.jpg" data-alt="IW MARK"></span><span class="product-caption"><strong>09 IW MARK</strong><span>↗</span></span></button>
+        <button class="product-card" type="button" data-product="9"><span class="product-index">10</span><span class="asset-slot product-slot" data-file="produk-10.jpg" data-alt="FIRST LIGHT"></span><span class="product-caption"><strong>10 FIRST LIGHT</strong><span>↗</span></span></button>
+      </div>
+    </section>
+
+    <section class="product-detail section-wrap" id="detail-produk" aria-labelledby="detail-title">
+      <div class="detail-title-row"><p class="eyebrow">GARMENT SPECIFICATION / SELECTED DESIGN</p><span class="detail-code">IW — 001</span></div>
+      <div class="detail-layout">
+        <div><p class="detail-number" id="detail-number">01</p><h2 id="detail-title">SIGNAL WAVE</h2><p class="detail-price">Harga menyusul</p></div>
+        <div class="spec-table">
+          <div><span>DESIGN</span><strong id="detail-design">01 SIGNAL WAVE</strong></div>
+          <div><span>SIZE</span><strong>M / L / XL</strong></div>
+          <div><span>MATERIAL</span><strong>PREMIUM COTTON</strong></div>
+          <div><span>FIT</span><strong>OVERSIZED</strong></div>
+          <div><span>COLOR</span><strong>BLACK</strong></div>
+          <div><span>STATUS</span><strong>HARGA MENYUSUL</strong></div>
+        </div>
+      </div>
+      <a class="button button-primary order-button" id="order-selected" href="https://wa.me/6285196851431" target="_blank" rel="noopener">TANYAKAN DESAIN INI VIA WA <span>↗</span></a>
+    </section>
+
+    <section class="lookbook section-wrap" id="lookbook">
+      <div class="section-heading lookbook-heading"><div><p class="eyebrow">DROP 001 / VISUAL RECORD</p><h2>LOOKBOOK<span class="title-period">.</span></h2></div><span class="section-aside">CONTACT SHEET<br>SEMARANG / 2026</span></div>
+      <div class="lookbook-board">
+        <div class="lookbook-photo lookbook-one"><span class="asset-slot" data-file="produk-03.jpg" data-alt="Foto lookbook INNERWAVE produk-03.jpg"></span><b>INNERWAVE</b></div>
+        <div class="lookbook-photo lookbook-two"><span class="asset-slot" data-file="produk-07.jpg" data-alt="Foto lookbook INNERWAVE produk-07.jpg"></span><b>EST. 2026</b></div>
+        <div class="lookbook-sticker">IW<br><small>DROP<br>001</small></div>
+        <p class="lookbook-note">10 DESIGNS<br>BLACK / OVERSIZED<br>SEMARANG, ID</p>
+      </div>
+      <p class="lookbook-caption">LOOKBOOK ASSET — FOTO PRODUK ASLI AKAN DITAMPILKAN SAAT FILE TERSEDIA.</p>
+    </section>
+
+    <section class="about-section section-wrap" id="tentang">
+      <div class="about-panel">
+        <p class="eyebrow">ABOUT THE LABEL / 2026</p>
+        <h2>INNERWAVE<br>BERDIRI 2026<br>DI SEMARANG.</h2>
+        <div class="about-bottom"><p>Designer: <strong>Farrel Leonardo.</strong></p><span>INNERWAVE / STREETWEAR DIVISION</span></div>
+      </div>
+    </section>
+
+    <section class="how-to section-wrap" id="cara-order">
+      <div class="section-heading"><div><p class="eyebrow">ORDER PROCESS / DROP 001</p><h2>CARA ORDER<span class="title-period">.</span></h2></div><span class="section-aside">WHATSAPP<br>MYREL STORE</span></div>
+      <div class="steps">
+        <div class="step"><span class="step-no">01</span><div><h3>PILIH DESAIN</h3><p>Tentukan satu dari 10 desain Drop 001.</p></div></div>
+        <div class="step"><span class="step-no">02</span><div><h3>CHAT WA</h3><p>Kirim nama desain yang ingin ditanyakan.</p></div></div>
+        <div class="step"><span class="step-no">03</span><div><h3>BAYAR</h3><p>Konfirmasi detail dan pembayaran melalui admin.</p></div></div>
+        <div class="step"><span class="step-no">04</span><div><h3>KIRIM</h3><p>Pesanan diproses setelah konfirmasi.</p></div></div>
+      </div>
+      <a class="button button-primary" href="https://wa.me/6285196851431?text=Halo%20MYREL%20STORE%2C%20saya%20ingin%20bertanya%20tentang%20INNERWAVE%20Drop%20001." target="_blank" rel="noopener">CHAT MYREL STORE <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <a class="footer-wordmark" href="#home">INNERWAVE<span>®</span></a>
+    <span class="copyright">© 2026 INNERWAVE</span>
+    <div class="social-list" aria-label="Media sosial"><span>TIKTOK</span><span>INSTAGRAM</span><span>YOUTUBE</span><span>DISCORD</span></div>
+    <a class="hashtag" href="#home">#INNERWAVE</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
