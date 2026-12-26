@@ -9,7 +9,7 @@
   --line:#29262E;
   --font:"Space Grotesk",sans-serif;
   --mono:"JetBrains Mono",monospace;
-  --hand:"Caveat",cursive
+
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--bg);overflow-x:hidden}
