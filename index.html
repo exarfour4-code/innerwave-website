@@ -1,96 +1,109 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="INNERWAVE — Streetwear Division. Est. 2026.">
-  <title>INNERWAVE® — Streetwear Division / Est. 2026</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INNERWAVE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050505;color:#fff;overflow-x:hidden}
+a{color:#fff;text-decoration:none}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid #2a2438;position:sticky;top:0;background:#050505;z-index:10}
+.logo{font-weight:900;letter-spacing:2px}
+.logo span{color:#8b5cf6}
+.menu{display:flex;gap:28px;font-size:14px}
+.menu a:first-child{color:#a78bfa;border-bottom:2px solid #7c3aed;padding-bottom:6px}
+.store{background:#7c3aed;padding:10px 18px;font-weight:700;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.hero{min-height:620px;display:grid;grid-template-columns:42% 43% 15%;background:linear-gradient(90deg,#050505 35%,rgba(5,5,5,.25)),url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:cover;background-position:72% 18%;padding:56px 32px 28px}
+.small{color:#a78bfa;letter-spacing:4px;font-size:12px}
+h1{font-size:76px;font-style:italic;letter-spacing:1px;background:linear-gradient(#fff,#8a8a96,#fff);-webkit-background-clip:text;color:transparent;line-height:1}
+.est{letter-spacing:4px;margin:14px 0 28px}
+.slogan{font-weight:900;line-height:1.5;margin-bottom:18px}
+p{color:#d6d3e0;line-height:1.7;font-size:15px;max-width:480px}
+.btns{display:flex;gap:14px;margin-top:28px}
+.btn{padding:15px 24px;font-weight:700;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.ungu{background:#7c3aed}
+.garis{border:1px solid #7c3aed;background:rgba(0,0,0,.65)}
+.panel{align-self:center;background:rgba(5,5,10,.82);border:1px solid #7c3aed;padding:22px 16px;transform:skewY(-4deg)}
+.panel div{padding:16px 0;border-bottom:1px solid #332b4d;font-size:12px;letter-spacing:2px}
+.panel div:last-child{border:0}
+.herofoot{grid-column:1/4;display:flex;justify-content:space-between;font-family:monospace;font-size:11px;letter-spacing:3px;margin-top:36px}
+section{padding:34px 32px;border-top:1px solid #241d36}
+.collection{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center}
+h2{font-size:30px;letter-spacing:1px}
+.sub{color:#a78bfa;font-size:12px;letter-spacing:2px;margin-top:8px;line-height:1.6}
+.strip{height:170px;background:url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:175% auto;background-position:78% 76%;border:1px solid #2a2438}
+.about{display:grid;grid-template-columns:1fr 1.4fr .7fr 1fr 1fr;gap:28px;align-items:center}
+.star{font-size:74px;text-align:center;color:#e5e7eb;text-shadow:0 0 24px #7c3aed}
+.label{color:#a78bfa;font-size:11px;letter-spacing:3px;margin-bottom:10px}
+.quote{font-size:24px;font-weight:900;line-height:1.35}
+footer{display:flex;justify-content:space-between;gap:20px;padding:24px 32px;border-top:1px solid #241d36;font-size:13px;color:#cfcbd9;flex-wrap:wrap}
+.sosmed{display:flex;gap:18px}
+@media(max-width:800px){
+  .menu{display:none}
+  nav{padding:0 18px}
+  .hero{grid-template-columns:1fr;padding:36px 20px;background-position:68% 12%}
+  h1{font-size:52px}
+  .panel{margin-top:260px;transform:none;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+  .herofoot{grid-column:1}
+  .collection,.about{grid-template-columns:1fr}
+  section{padding:28px 20px}
+  .strip{background-size:260% auto;background-position:72% 76%}
+}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="#beranda" aria-label="INNERWAVE beranda">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 1 38 26 63 32 38 38 32 63 26 38 1 32 26 26Z" fill="#F2F0EA"/><path d="M32 1 26 26 32 32 38 26Z" fill="#AAAAB4"/><path d="M1 32 26 26 32 32 26 38Z" fill="#7C7C88"/></svg>
-      <span>INNERWAVE</span><sup>®</sup>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka navigasi">☰</button>
-    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
-      <a class="active" href="#beranda">Beranda</a>
-      <a href="#koleksi">Koleksi</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#lookbook">Lookbook</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="beranda" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="hero-kicker">INNERWAVE<sup>®</sup></p>
-        <h1 id="hero-title">INNERWAVE</h1>
-        <p class="hero-est">EST. 2026</p>
-        <p class="hero-slogan">DREAM BIGGER. MOVE FORWARD. BE DIFFERENT.</p>
-        <p class="hero-description">INNERWAVE adalah lebih dari sekadar clothing brand. Ini adalah simbol dari generasi yang terus melangkah, berpikir lebih jauh, dan tampil beda di setiap langkah.</p>
-        <div class="hero-actions">
-          <a class="button-primary" href="#koleksi">Jelajahi Koleksi <span>→</span></a>
-          <a class="button-secondary" href="#tentang">Tentang INNERWAVE</a>
-        </div>
-      </div>
-      <div class="hero-artwork">
-        <img src="assets/hero-reference-crop.webp" alt="Kaos INNERWAVE hitam oversized tampak depan dan belakang dengan detail chrome dan ungu, berlatar bulan dan pegunungan gelap" fetchpriority="high">
-      </div>
-      <aside class="hero-info-panel" aria-label="Identitas desain">
-        <div class="info-item"><span>PREMIUM<br>COTTON</span><i class="info-star" aria-hidden="true">✦</i></div>
-        <div class="info-item"><span>OVERSIZED FIT</span><i class="info-shirt" aria-hidden="true">▱</i></div>
-        <div class="info-item"><span>LIMITED EDITION</span><i class="info-diamond" aria-hidden="true">◇</i></div>
-      </aside>
-      <div class="hero-bottom">
-        <div class="hero-meta"><span>EST. 2026</span><i></i><span>STREETWEAR DIVISION</span></div>
-        <a class="scroll-cue" href="#koleksi"><span class="scroll-wheel">↕</span> SCROLL DOWN</a>
-      </div>
-    </section>
+<nav>
+  <a class="logo" href="#">✦ INNER<span>WAVE</span></a>
+  <div class="menu">
+    <a href="#">Beranda</a><a href="#koleksi">Koleksi</a>
+    <a href="#tentang">Tentang</a><a href="#koleksi">Lookbook</a>
+    <a href="#kontak">Kontak</a>
+  </div>
+  <a class="store" href="#koleksi">MYREL STORE</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="small">INNERWAVE</div>
+    <h1>INNERWAVE</h1>
+    <div class="est">EST. 2026</div>
+    <div class="slogan">DREAM BIGGER.<br>MOVE FORWARD.<br>BE DIFFERENT.</div>
+    <p>INNERWAVE adalah lebih dari sekadar clothing brand. Ini adalah simbol dari generasi yang terus melangkah, berpikir lebih jauh, dan tampil beda di setiap langkah.</p>
+    <div class="btns">
+      <a class="btn ungu" href="#koleksi">Jelajahi Koleksi →</a>
+      <a class="btn garis" href="#tentang">Tentang INNERWAVE</a>
     </div>
+  </div>
+  <div></div>
+  <aside class="panel">
+    <div>PREMIUM<br>COTTON</div>
+    <div>OVERSIZED<br>FIT</div>
+    <div>LIMITED<br>EDITION</div>
+  </aside>
+  <div class="herofoot"><span>EST.2026 | STREETWEAR DIVISION</span><span>SCROLL DOWN ↓</span></div>
+</header>
 
-    <section class="brand-intro-section" id="tentang" aria-labelledby="about-title">
-      <div class="about-block">
-        <div class="about-heading">
-          <p class="eyebrow">TENTANG INNERWAVE <span>/</span> 2026</p>
-          <h2 id="about-title">INNER<br>WAVE<span>.</span></h2>
-        </div>
-        <div class="about-copy">
-          <p>INNERWAVE adalah brand streetwear yang berdiri pada 2026.</p>
-          <p>Namanya dari inner wave, gelombang dari dalam. Tenang di luar, bergerak terus di dalam.</p>
-          <p>INNERWAVE dibuat untuk orang yang tidak perlu berisik untuk kelihatan.</p>
-          <p>Hitam jadi dasarnya. Bintang empat sisi jadi tandanya.</p>
-        </div>
-      </div>
+<section class="collection" id="koleksi">
+  <div><h2>OUR<br>COLLECTION</h2><div class="sub">10+ DESAIN EKSKLUSIF<br>HANYA DI INNERWAVE</div></div>
+  <div class="strip"></div>
+</section>
 
-      <div class="symbol-block">
-        <p class="eyebrow">SIMBOL INNERWAVE <span>/</span> TANDA DAN GERAK</p>
-        <div class="symbol-copy">
-          <p>Bintang empat sisi adalah tanda INNERWAVE.</p>
-          <p>Gelombang di bawahnya adalah geraknya.</p>
-          <p>Diam, tapi tidak berhenti.</p>
-        </div>
-      </div>
+<section class="about" id="tentang">
+  <h2>TENTANG<br>INNERWAVE</h2>
+  <p>INNERWAVE berdiri pada tahun 2026 dengan tujuan menghadirkan produk streetwear berkualitas tinggi, desain futuristik, dan identitas yang kuat untuk generasi muda Indonesia.</p>
+  <div class="star">✦</div>
+  <div><div class="label">PEMILIK BRAND</div><b>Farrel Leonardo Haris<br>D' Apriliano</b><p>Founder & Owner<br>of INNERWAVE</p></div>
+  <div class="quote">MORE THAN<br>JUST A BRAND.<br><span style="color:#a78bfa">IT'S A LIFESTYLE.</span></div>
+</section>
 
-      <div class="emblem-poster" aria-label="Foto poster referensi INNERWAVE yang diunggah">
-        <img class="poster-reference-image" src="assets/brand-poster.webp" alt="Poster referensi INNERWAVE dari foto yang diunggah" loading="lazy" decoding="async">
-      </div>
-    </section>
-  </main>
+<footer id="kontak">
+  <b>✦ INNERWAVE</b>
+  <span>© 2026 INNERWAVE. All rights reserved.</span>
+  <div class="sosmed"><a href="https://www.tiktok.com">TikTok</a><a href="https://www.instagram.com">Instagram</a><a href="https://www.youtube.com">YouTube</a><a href="https://discord.com">Discord</a></div>
+  <b>#INNERWAVE</b>
+</footer>
 
-  <footer id="kontak">
-    <a class="footer-wordmark" href="#beranda">INNERWAVE<span>®</span></a>
-    <div class="footer-credits">
-      <span class="footer-designer">Designer: Farrel Leonardo</span>
-      <span class="copyright">© 2026 INNERWAVE</span>
-    </div>
-    </footer>
-  <script src="script.js"></script>
 </body>
 </html>
