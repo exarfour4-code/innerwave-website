@@ -2,15 +2,14 @@
 
 Brand: INNERWAVE  
 Established: 2026  
-Location: Semarang, Indonesia
 
 This repository contains the INNERWAVE brand showcase website. It is not an online store. The page presents one main T-shirt design reference and a process-sketch sheet.
 
 ## Stage 1
 - Swiss-style navigation
 - Editorial hero using the supplied main T-shirt photo
-- Yellow moving marquee
-- Paper-style process sketch drawn with inline SVG
+- Yellow seamless 20-second marquee
+- Dark blueprint process panel with inline SVG
 - Minimal footer credit
 
 ## Main visual asset
