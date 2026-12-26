@@ -200,3 +200,6 @@ footer{min-height:82px;padding:17px 5vw;display:flex;align-items:center;justify-
   .social-list{grid-column:1/-1;gap:13px;font-size:9px}
   .hashtag{grid-column:1/-1;font-size:10px}
 }
+
+.optional-logo{display:none;max-width:165px;max-height:31px;object-fit:contain}.wordmark.has-logo .optional-logo,.footer-wordmark.has-logo .optional-logo{display:block}.wordmark.has-logo .wordmark-text,.footer-wordmark.has-logo .wordmark-text{display:none}
+@media(max-width:600px){.optional-logo{max-width:135px;max-height:27px}}
