@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=1200">
 <title>INNERWAVE</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -11,45 +11,36 @@ a{color:#fff;text-decoration:none}
 nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid #2a2438;position:sticky;top:0;background:#050505;z-index:10}
 .logo{font-weight:900;letter-spacing:2px}
 .logo span{color:#8b5cf6}
-.menu{display:flex;gap:28px;font-size:14px}
+.menu{display:flex;gap:28px;font-size:14px;margin-left:auto}
 .menu a:first-child{color:#a78bfa;border-bottom:2px solid #7c3aed;padding-bottom:6px}
-.store{background:#7c3aed;padding:10px 18px;font-weight:700;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
-.hero{min-height:620px;display:grid;grid-template-columns:42% 43% 15%;background:linear-gradient(90deg,#050505 35%,rgba(5,5,5,.25)),url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:cover;background-position:72% 18%;padding:56px 32px 28px}
+.hero{min-height:560px;display:grid;grid-template-columns:42% 43% 15%;padding:56px 32px 28px;position:relative;background:url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:170% auto;background-position:92% 0%;background-repeat:no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0%,rgba(5,5,5,.98) 28%,rgba(5,5,5,.88) 40%,rgba(5,5,5,.62) 52%,rgba(5,5,5,.32) 64%,rgba(5,5,5,.10) 78%,rgba(5,5,5,0) 100%),linear-gradient(180deg,rgba(5,5,5,.55) 0%,rgba(5,5,5,0) 22%,rgba(5,5,5,0) 72%,#050505 100%)}
+.hero>*{position:relative;z-index:1}
 .small{color:#a78bfa;letter-spacing:4px;font-size:12px}
-h1{font-size:76px;font-style:italic;letter-spacing:1px;background:linear-gradient(#fff,#8a8a96,#fff);-webkit-background-clip:text;color:transparent;line-height:1}
+h1{font-size:72px;font-style:italic;background:linear-gradient(180deg,#ffffff 0%,#d9d9e3 30%,#7d7d8c 52%,#f2f2f7 72%,#9a9aa8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
 .est{letter-spacing:4px;margin:14px 0 28px}
 .slogan{font-weight:900;line-height:1.5;margin-bottom:18px}
 p{color:#d6d3e0;line-height:1.7;font-size:15px;max-width:480px}
 .btns{display:flex;gap:14px;margin-top:28px}
-.btn{padding:15px 24px;font-weight:700;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.ungu{background:#7c3aed}
+.btn{padding:15px 24px;font-weight:700;white-space:nowrap;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.ungu{background:linear-gradient(135deg,#8b5cf6,#6d28d9)}
 .garis{border:1px solid #7c3aed;background:rgba(0,0,0,.65)}
-.panel{align-self:center;background:rgba(5,5,10,.82);border:1px solid #7c3aed;padding:22px 16px;transform:skewY(-4deg)}
+.panel{align-self:center;background:rgba(5,5,10,.85);border:1px solid #7c3aed;padding:22px 16px;transform:skewY(-4deg)}
 .panel div{padding:16px 0;border-bottom:1px solid #332b4d;font-size:12px;letter-spacing:2px}
 .panel div:last-child{border:0}
 .herofoot{grid-column:1/4;display:flex;justify-content:space-between;font-family:monospace;font-size:11px;letter-spacing:3px;margin-top:36px}
 section{padding:34px 32px;border-top:1px solid #241d36}
 .collection{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center}
-h2{font-size:30px;letter-spacing:1px}
+h2{font-size:30px}
 .sub{color:#a78bfa;font-size:12px;letter-spacing:2px;margin-top:8px;line-height:1.6}
-.strip{height:170px;background:url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:175% auto;background-position:78% 76%;border:1px solid #2a2438}
+.strip{height:170px;background:url('file_00000000ea1092119793fb13fb2f0ca4.png');background-size:175% auto;background-position:78% 76%;background-repeat:no-repeat;border:1px solid #2a2438}
 .about{display:grid;grid-template-columns:1fr 1.4fr .7fr 1fr 1fr;gap:28px;align-items:center}
-.star{font-size:74px;text-align:center;color:#e5e7eb;text-shadow:0 0 24px #7c3aed}
+.star{font-size:74px;text-align:center;text-shadow:0 0 24px #7c3aed}
 .label{color:#a78bfa;font-size:11px;letter-spacing:3px;margin-bottom:10px}
 .quote{font-size:24px;font-weight:900;line-height:1.35}
-footer{display:flex;justify-content:space-between;gap:20px;padding:24px 32px;border-top:1px solid #241d36;font-size:13px;color:#cfcbd9;flex-wrap:wrap}
+footer{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:24px 32px;border-top:1px solid #241d36;font-size:13px;color:#cfcbd9}
+.designer{font-size:10px;color:#8f8a9e;letter-spacing:1px;margin-bottom:5px}
 .sosmed{display:flex;gap:18px}
-@media(max-width:800px){
-  .menu{display:none}
-  nav{padding:0 18px}
-  .hero{grid-template-columns:1fr;padding:36px 20px;background-position:68% 12%}
-  h1{font-size:52px}
-  .panel{margin-top:260px;transform:none;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
-  .herofoot{grid-column:1}
-  .collection,.about{grid-template-columns:1fr}
-  section{padding:28px 20px}
-  .strip{background-size:260% auto;background-position:72% 76%}
-}
 </style>
 </head>
 <body>
@@ -61,7 +52,6 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:24px 32px;bor
     <a href="#tentang">Tentang</a><a href="#koleksi">Lookbook</a>
     <a href="#kontak">Kontak</a>
   </div>
-  <a class="store" href="#koleksi">MYREL STORE</a>
 </nav>
 
 <header class="hero">
@@ -100,7 +90,10 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:24px 32px;bor
 
 <footer id="kontak">
   <b>✦ INNERWAVE</b>
-  <span>© 2026 INNERWAVE. All rights reserved.</span>
+  <div>
+    <div class="designer">designer: Farrel Leonardo</div>
+    <span>© 2026 INNERWAVE. All rights reserved.</span>
+  </div>
   <div class="sosmed"><a href="https://www.tiktok.com">TikTok</a><a href="https://www.instagram.com">Instagram</a><a href="https://www.youtube.com">YouTube</a><a href="https://discord.com">Discord</a></div>
   <b>#INNERWAVE</b>
 </footer>
