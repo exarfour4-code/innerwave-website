@@ -1,1 +1,51 @@
-const names=["SIGNAL WAVE","VOID ORBIT","INNER STAR","PURPLE TRACE","NORTH SIGNAL","COSMIC FLOW","WAVE THEORY","NIGHT SHIFT","INFINITE MARK","FIRST LIGHT"];const gallery=document.querySelector("#gallery");const modal=document.querySelector("#modal");function pos(i){return (i/9*100).toFixed(3)+"%"}function render(){gallery.innerHTML="";names.forEach((name,i)=>{const card=document.createElement("article");card.className="design-card";card.innerHTML='<div class="design-photo" style="--pos:'+pos(i)+'"></div><div class="design-name">'+String(i+1).padStart(2,"0")+' / '+name+'</div>';card.addEventListener("click",()=>openDesign(i));gallery.append(card)})}function openDesign(i){document.querySelector("#modal-photo").style.setProperty("--pos",pos(i));document.querySelector("#modal-no").textContent="PRE-DESIGN / "+String(i+1).padStart(2,"0");document.querySelector("#modal-title").textContent=names[i];modal.classList.add("open");modal.setAttribute("aria-hidden","false")}function close(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true")}document.querySelector(".close").addEventListener("click",close);modal.addEventListener("click",e=>{if(e.target===modal)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector("nav").classList.remove("open")));document.querySelector(".menu").addEventListener("click",()=>document.querySelector("nav").classList.toggle("open"));document.querySelector("#prev").addEventListener("click",()=>gallery.scrollBy({left:-250,behavior:"smooth"}));document.querySelector("#next").addEventListener("click",()=>gallery.scrollBy({left:250,behavior:"smooth"}));render();
+const PRODUCTS=[
+  "SIGNAL WAVE","INNERWAVE VERTICAL","STAR LOGO","PURPLE THORN","MINIMAL STAR",
+  "CORE LOGO","CHROME WAVE","ORBIT BACK","IW MARK","FIRST LIGHT"
+];
+const WA_NUMBER="6285196851431";
+function setSlot(slot){
+  const file=slot.dataset.file;
+  if(!file)return;
+  const img=new Image();
+  img.alt=slot.dataset.alt||file;
+  img.loading="lazy";
+  img.decoding="async";
+  img.src="assets/"+file;
+  img.onload=()=>{slot.appendChild(img);slot.classList.add("has-image")};
+  img.onerror=()=>{};
+}
+document.querySelectorAll(".asset-slot").forEach(setSlot);
+let selected=0;
+function chooseProduct(index,scroll=false){
+  selected=index;
+  const n=String(index+1).padStart(2,"0");
+  const name=PRODUCTS[index];
+  document.querySelector("#detail-number").textContent=n;
+  document.querySelector("#detail-title").textContent=name;
+  document.querySelector("#detail-design").textContent=n+" "+name;
+  const message="Halo MYREL STORE, saya ingin bertanya tentang INNERWAVE Drop 001 desain "+n+" "+name+". Mohon info harga dan ketersediaannya.";
+  document.querySelector("#order-selected").href="https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(message);
+  document.querySelectorAll(".product-card").forEach(card=>{
+    const active=Number(card.dataset.product)===index;
+    card.classList.toggle("selected",active);
+    card.setAttribute("aria-pressed",active?"true":"false");
+  });
+  if(scroll)document.querySelector("#detail-produk").scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.querySelectorAll(".product-card").forEach(card=>{
+  card.addEventListener("click",()=>chooseProduct(Number(card.dataset.product),true));
+  card.setAttribute("aria-pressed","false");
+});
+chooseProduct(0);
+const menu=document.querySelector(".menu-toggle");
+const nav=document.querySelector(".main-nav");
+menu.addEventListener("click",()=>{
+  const open=nav.classList.toggle("open");
+  menu.setAttribute("aria-expanded",String(open));
+  menu.querySelector("span").textContent=open?"−":"＋";
+});
+nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+  nav.classList.remove("open");
+  menu.setAttribute("aria-expanded","false");
+  menu.querySelector("span").textContent="＋";
+}));
