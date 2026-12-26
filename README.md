@@ -1,21 +1,19 @@
-# INNERWAVE — Drop 001 / Streetwear Division
+# INNERWAVE — Streetwear Division
 
-Brand: INNERWAVE, EST. 2026  
-Location: Semarang  
-Designer: Farrel Leonardo  
-Store: [MYREL STORE](https://myrelstore.my.id/)
+Brand: INNERWAVE  
+Established: 2026  
+Location: Semarang, Indonesia
 
-## Product information
-- 10 designs with names maintained as provided.
-- Color: Black
-- Fit: Oversized
-- Sizes: M / L / XL
-- Price: Harga menyusul
+This repository contains the INNERWAVE brand showcase website. It is not an online store. The page presents one main T-shirt design reference and a process-sketch sheet.
 
-## Product image assets
-Upload the actual product photographs to `assets/` with these exact filenames:
-`produk-01.jpg` through `produk-10.jpg`.
+## Stage 1
+- Swiss-style navigation
+- Editorial hero using the supplied main T-shirt photo
+- Yellow moving marquee
+- Paper-style process sketch drawn with inline SVG
+- Minimal footer credit
 
-Optional logo asset: `logo.png`. Until the actual logo file is provided, the header and footer use the INNERWAVE text wordmark.
+## Main visual asset
+`assets/hero-products.webp` is the original front/back product view cropped from the user-provided design reference.
 
-The reference screenshot is used only as a layout and visual-direction reference. It is not embedded as a page image or used as a product photo.
+No product grid, pricing, cart, checkout, purchase action, or WhatsApp ordering is included.
