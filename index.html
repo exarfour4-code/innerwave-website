@@ -13,38 +13,46 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#beranda" aria-label="INNERWAVE beranda">INNERWAVE<span>®</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENU <b>＋</b></button>
+    <a class="wordmark" href="#beranda" aria-label="INNERWAVE beranda">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 1 38 26 63 32 38 38 32 63 26 38 1 32 26 26Z" fill="#F2F0EA"/><path d="M32 1 26 26 32 32 38 26Z" fill="#AAAAB4"/><path d="M1 32 26 26 32 32 26 38Z" fill="#7C7C88"/></svg>
+      <span>INNERWAVE</span><sup>®</sup>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka navigasi">☰</button>
     <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
       <a class="active" href="#beranda">Beranda</a>
+      <a href="#koleksi">Koleksi</a>
       <a href="#tentang">Tentang</a>
+      <a href="#lookbook">Lookbook</a>
       <a href="#kontak">Kontak</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="beranda" aria-labelledby="hero-title">
-      <div class="hero-visual">
-        <img src="assets/hero-products.webp" alt="Satu desain kaos hitam oversized INNERWAVE, tampak depan dan belakang, diambil dari foto desain asli">
-        <span class="visual-index">INNERWAVE <i>—</i> EST. 2026</span>
-      </div>
-      <div class="hero-heading">
-        <p class="eyebrow">STREETWEAR DIVISION <span>/</span> EST. 2026</p>
-        <h1 id="hero-title">INNERWAVE<span>®</span></h1>
-      </div>
       <div class="hero-copy">
+        <p class="hero-kicker">INNERWAVE<sup>®</sup></p>
+        <h1 id="hero-title">INNERWAVE</h1>
         <p class="hero-est">EST. 2026</p>
-        <p class="hero-description">Satu desain utama kaos hitam oversized. Logo chrome, bintang empat sisi, garis orbit, dan aksen ungu.</p>
-        <a class="hero-link" href="#tentang">KENALI INNERWAVE <span>↘</span></a>
+        <p class="hero-slogan">DREAM BIGGER. MOVE FORWARD. BE DIFFERENT.</p>
+        <p class="hero-description">INNERWAVE adalah lebih dari sekadar clothing brand. Ini adalah simbol dari generasi yang terus melangkah, berpikir lebih jauh, dan tampil beda di setiap langkah.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#koleksi">Jelajahi Koleksi <span>→</span></a>
+          <a class="button-secondary" href="#tentang">Tentang INNERWAVE</a>
+        </div>
       </div>
-      <span class="hero-side-note">01 / ORIGINAL DESIGN REFERENCE</span>
+      <div class="hero-artwork">
+        <img src="assets/hero-reference-crop.webp" alt="Kaos INNERWAVE hitam oversized tampak depan dan belakang dengan detail chrome dan ungu, berlatar bulan dan pegunungan gelap" fetchpriority="high">
+      </div>
+      <aside class="hero-info-panel" aria-label="Identitas desain">
+        <div class="info-item"><span>PREMIUM<br>COTTON</span><i class="info-star" aria-hidden="true">✦</i></div>
+        <div class="info-item"><span>OVERSIZED FIT</span><i class="info-shirt" aria-hidden="true">▱</i></div>
+        <div class="info-item"><span>LIMITED EDITION</span><i class="info-diamond" aria-hidden="true">◇</i></div>
+      </aside>
+      <div class="hero-bottom">
+        <div class="hero-meta"><span>EST. 2026</span><i></i><span>STREETWEAR DIVISION</span></div>
+        <a class="scroll-cue" href="#koleksi"><span class="scroll-wheel">↕</span> SCROLL DOWN</a>
+      </div>
     </section>
-
-    <div class="marquee" aria-label="INNERWAVE — EST. 2026 — DROP 001">
-      <div class="marquee-track">
-        <div class="marquee-group"><span>INNERWAVE</span><b>-</b><span>EST. 2026</span><b>-</b><span>DROP 001</span><b>-</b></div>
-        <div class="marquee-group" aria-hidden="true"><span>INNERWAVE</span><b>-</b><span>EST. 2026</span><b>-</b><span>DROP 001</span><b>-</b></div>
-      </div>
     </div>
 
     <section class="brand-intro-section" id="tentang" aria-labelledby="about-title">
