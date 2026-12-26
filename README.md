@@ -1,18 +1,11 @@
 # INNERWAVE — Streetwear Division
 
 Brand: INNERWAVE  
-Established: 2026  
+Established: 2026
 
-This repository contains the INNERWAVE brand showcase website. It is not an online store. The page presents one main T-shirt design reference and a process-sketch sheet.
-
-## Stage 1
-- Swiss-style navigation
-- Editorial hero using the supplied main T-shirt photo
-- Yellow seamless 20-second marquee
-- Dark blueprint process panel with inline SVG
-- Minimal footer credit
+This repository contains the INNERWAVE brand introduction website. It presents the brand story, its four-point star and wave symbol, the main T-shirt design photo, and a brand emblem poster.
 
 ## Main visual asset
-`assets/hero-products.webp` is the original front/back product view cropped from the user-provided design reference.
+`assets/hero-products.webp` is the front/back view cropped from the user-provided main design reference.
 
-No product grid, pricing, cart, checkout, purchase action, or WhatsApp ordering is included.
+The site is a brand showcase, not a shop or ordering page.
