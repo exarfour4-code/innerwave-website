@@ -146,7 +146,7 @@ footer{
   .sketch-board{padding:18px 12px 17px;min-height:0;transform:rotate(-.25deg)}
   .sketch-margin{font-size:9px;padding-bottom:9px}
   .process-drawing{min-height:0;height:auto;margin:12px auto}
-  .drawing-label{font-size:12px}
+  .drawing-label{font-size:34px;letter-spacing:1px}
   .hand-note{font-size:19px}
   .note-star{left:4%;top:17%}
   .note-orbit{left:34%;top:14%}
