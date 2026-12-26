@@ -42,15 +42,10 @@ section{padding:clamp(44px,6vw,72px) clamp(18px,3vw,32px);border-top:1px solid #
 .t-ungu{color:#a78bfa}.t-cyan{color:#22d3ee}.t-pink{color:#f472b6}.t-lime{color:#a3e635}.t-oranye{color:#fb923c}
 h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;font-style:italic;font-weight:900;margin-bottom:16px}
 .sub{color:#a78bfa;font-size:12px;letter-spacing:2px;line-height:1.7;font-family:monospace}
-.desain{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:30px}
-.desain div{aspect-ratio:3/4;border:1px solid #2e2647;display:flex;flex-direction:column;justify-content:space-between;padding:16px;font-family:monospace}
-.desain b{font-size:26px;font-style:italic}
-.desain span{font-size:10px;letter-spacing:2px;line-height:1.6}
-.d1{background:radial-gradient(circle at 70% 25%,rgba(167,139,250,.75),transparent 42%),linear-gradient(180deg,#17102b,#07050d)}
-.d2{background:radial-gradient(circle at 30% 25%,rgba(34,211,238,.7),transparent 42%),linear-gradient(180deg,#06202b,#05090d)}
-.d3{background:radial-gradient(circle at 70% 25%,rgba(244,114,182,.7),transparent 42%),linear-gradient(180deg,#2b0f22,#0d050a)}
-.d4{background:radial-gradient(circle at 30% 25%,rgba(163,230,53,.6),transparent 42%),linear-gradient(180deg,#16260a,#080d05)}
-.d5{background:radial-gradient(circle at 70% 25%,rgba(251,146,60,.7),transparent 42%),linear-gradient(180deg,#2b1808,#0d0805)}
+.daftar{margin-top:26px}
+.daftar div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid #2a2438}
+.daftar b{font-size:clamp(20px,2.6vw,30px);font-style:italic}
+.daftar span{font-family:monospace;font-size:11px;letter-spacing:3px;white-space:nowrap}
 .about{display:grid;grid-template-columns:1fr 1.6fr .6fr 1.2fr;gap:32px;align-items:center}
 .star{font-size:80px;text-align:center;background:linear-gradient(180deg,#fff,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 26px rgba(124,58,237,.8))}
 .quote{font-size:clamp(22px,2.4vw,30px);font-weight:900;font-style:italic;line-height:1.3}
@@ -64,14 +59,7 @@ h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;font-style:italic;font-weigh
 .k-cyan{border-top:3px solid #22d3ee}.k-cyan .no{color:#22d3ee}
 .k-pink{border-top:3px solid #f472b6}.k-pink .no{color:#f472b6}
 .k-lime{border-top:3px solid #a3e635}.k-lime .no{color:#a3e635}
-.artikel .card{padding:0;overflow:hidden}
-.artikel .gambar{height:180px;position:relative;overflow:hidden}
-.artikel .gambar::after{content:"✦";position:absolute;right:18px;bottom:6px;font-size:74px;color:rgba(255,255,255,.9)}
-.g1{background:radial-gradient(circle at 75% 20%,#fde68a 0 34px,transparent 36px),linear-gradient(160deg,#164e63,#0ea5e9 55%,#082f49)}
-.g2{background:radial-gradient(circle at 25% 20%,#fff 0 28px,transparent 30px),linear-gradient(160deg,#4a044e,#c026d3 55%,#701a3d)}
-.g3{background:repeating-linear-gradient(115deg,#111827 0 26px,#1f2937 26px 52px),linear-gradient(90deg,#f97316,#facc15)}
-.artikel .isi{padding:24px}
-.meta{font-family:monospace;font-size:10px;letter-spacing:3px;margin-bottom:12px}
+.meta{font-family:monospace;font-size:10px;letter-spacing:3px;margin-bottom:14px}
 .baca{display:inline-block;margin-top:18px;font-weight:700;font-size:13px;letter-spacing:1px}
 .timeline div{display:grid;grid-template-columns:110px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid #2a2438}
 .timeline b{font-family:monospace;letter-spacing:2px}
@@ -110,8 +98,6 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;
   .herofoot{flex-direction:column;align-items:center;gap:6px;text-align:center;margin-top:20px;font-size:9px;letter-spacing:2px}
   section{padding:44px 20px}
   .about,.duo{grid-template-columns:1fr;gap:22px}
-  .desain{grid-template-columns:repeat(2,1fr)}
-  .desain div:last-child{grid-column:1/-1;aspect-ratio:auto;min-height:120px}
   .star{text-align:left;font-size:52px;line-height:1}
   .kartu{grid-template-columns:1fr}
   .timeline div{grid-template-columns:1fr;gap:8px}
@@ -158,12 +144,12 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;
   <div class="tag t-ungu">01 // COLLECTION</div>
   <h2>OUR COLLECTION</h2>
   <div class="sub">10+ DESAIN EKSKLUSIF HANYA DI INNERWAVE</div>
-  <div class="desain">
-    <div class="d1"><b>01</b><span>MOON<br>MOUNTAIN</span></div>
-    <div class="d2"><b>02</b><span>CYAN<br>WAVE</span></div>
-    <div class="d3"><b>03</b><span>PINK<br>NEBULA</span></div>
-    <div class="d4"><b>04</b><span>LIME<br>STATIC</span></div>
-    <div class="d5"><b>05</b><span>SOLAR<br>DRIFT</span></div>
+  <div class="daftar">
+    <div><b>Moon Mountain</b><span style="color:#a78bfa">01 // UNGU</span></div>
+    <div><b>Cyan Wave</b><span style="color:#22d3ee">02 // CYAN</span></div>
+    <div><b>Pink Nebula</b><span style="color:#f472b6">03 // PINK</span></div>
+    <div><b>Lime Static</b><span style="color:#a3e635">04 // LIME</span></div>
+    <div><b>Solar Drift</b><span style="color:#fb923c">05 // ORANYE</span></div>
   </div>
 </section>
 
@@ -196,37 +182,28 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;
   </div>
 </section>
 
-<section class="artikel" id="artikel">
+<section id="artikel">
   <div class="tag t-lime">04 // ARTIKEL</div>
   <h2>DARI INNERWAVE</h2>
   <p>Cerita dan hal-hal di balik layar yang bikin brand ini jalan.</p>
   <div class="kartu">
-    <article class="card">
-      <div class="gambar g1"></div>
-      <div class="isi">
-        <div class="meta" style="color:#22d3ee">CERITA // 3 MENIT BACA</div>
-        <h3>Awal Mula INNERWAVE: Dari Ide Kecil Jadi Brand</h3>
-        <p>Semuanya mulai dari satu pertanyaan: kenapa streetwear lokal nggak bisa punya identitas sekuat brand luar?</p>
-        <a class="baca" style="color:#22d3ee" href="#artikel">Baca Artikel →</a>
-      </div>
+    <article class="card k-cyan">
+      <div class="meta" style="color:#22d3ee">CERITA // 3 MENIT BACA</div>
+      <h3>Awal Mula INNERWAVE: Dari Ide Kecil Jadi Brand</h3>
+      <p>Semuanya mulai dari satu pertanyaan: kenapa streetwear lokal nggak bisa punya identitas sekuat brand luar?</p>
+      <a class="baca" style="color:#22d3ee" href="#artikel">Baca Artikel →</a>
     </article>
-    <article class="card">
-      <div class="gambar g2"></div>
-      <div class="isi">
-        <div class="meta" style="color:#f472b6">DI BALIK DESAIN // 4 MENIT BACA</div>
-        <h3>Kenapa Bulan dan Gunung? Cerita di Balik Grafis Kami</h3>
-        <p>Gunung itu tujuan, bulan itu penunjuk arah. Dua-duanya diam, tapi selalu ada. Itu cara kami ngomong soal konsistensi.</p>
-        <a class="baca" style="color:#f472b6" href="#artikel">Baca Artikel →</a>
-      </div>
+    <article class="card k-pink">
+      <div class="meta" style="color:#f472b6">DI BALIK DESAIN // 4 MENIT BACA</div>
+      <h3>Kenapa Bulan dan Gunung? Cerita di Balik Grafis Kami</h3>
+      <p>Gunung itu tujuan, bulan itu penunjuk arah. Dua-duanya diam, tapi selalu ada. Itu cara kami ngomong soal konsistensi.</p>
+      <a class="baca" style="color:#f472b6" href="#artikel">Baca Artikel →</a>
     </article>
-    <article class="card">
-      <div class="gambar g3"></div>
-      <div class="isi">
-        <div class="meta" style="color:#fb923c">IDENTITAS // 2 MENIT BACA</div>
-        <h3>Dari Ungu ke Semua Warna: Gelombang yang Membesar</h3>
-        <p>Awalnya cuma hitam dan ungu. Lama-lama sadar, gelombang di dalam tiap orang warnanya beda-beda.</p>
-        <a class="baca" style="color:#fb923c" href="#artikel">Baca Artikel →</a>
-      </div>
+    <article class="card" style="border-top:3px solid #fb923c">
+      <div class="meta" style="color:#fb923c">IDENTITAS // 2 MENIT BACA</div>
+      <h3>Dari Ungu ke Semua Warna: Gelombang yang Membesar</h3>
+      <p>Awalnya cuma hitam dan ungu. Lama-lama sadar, gelombang di dalam tiap orang warnanya beda-beda.</p>
+      <a class="baca" style="color:#fb923c" href="#artikel">Baca Artikel →</a>
     </article>
   </div>
 </section>
