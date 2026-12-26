@@ -1,3 +1,9 @@
+document.querySelectorAll(".optional-logo").forEach(img=>{
+  const activate=()=>img.closest(".wordmark, .footer-wordmark")?.classList.add("has-logo");
+  img.addEventListener("load",activate,{once:true});
+  img.addEventListener("error",()=>img.remove(),{once:true});
+  if(img.complete&&img.naturalWidth>0)activate();
+});
 const PRODUCTS=[
   "SIGNAL WAVE","INNERWAVE VERTICAL","STAR LOGO","PURPLE THORN","MINIMAL STAR",
   "CORE LOGO","CHROME WAVE","ORBIT BACK","IW MARK","FIRST LIGHT"
